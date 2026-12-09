@@ -2,71 +2,55 @@
   <img src="mark.svg" width="40" alt="">
 </p>
 
-<h3 align="center">void os</h3>
+<h3 align="center">void os<br><sub>keyboard launcher</sub></h3>
 
 <p align="center">
-  A minimal home screen for keyboard phones.<br>
-  <a href="https://voidos.dev/"><b>voidos.dev</b></a> &nbsp;·&nbsp; <a href="../../releases/latest"><b>Download</b></a>
+  A native homescreen, search and shortcuts for keyboard phones.<br>
+  <a href="https://voidos.dev/"><b>voidos.dev</b></a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=dev.voidos.launcher"><b>Play Store</b></a> &nbsp;·&nbsp; <a href="https://www.reddit.com/r/void_os/"><b>r/void_os</b></a>
 </p>
 
 <p align="center">
-  <img src="press/09-home-wallpaper.jpg" width="30%" alt="Void OS on a Titan 2 Elite: favorites row and a notifications pill over a wallpaper">
-  <img src="press/10-search-on-device.jpg" width="30%" alt="Typing on the physical keyboard filters apps and settings over the wallpaper">
+  <img src="press/device/titan-home-purple.jpg" width="30%" alt="Void OS on a Titan 2 Elite">
+  <img src="press/device/titan-search.jpg" width="30%" alt="Typing on the keyboard filters apps">
+  <img src="press/device/titan-app-list-yellow.jpg" width="30%" alt="The app list">
 </p>
+
+> Void OS 1.3 is in closed testing on Google Play. Public launch December 22.
+> The 0.x APKs here are still available and free for download, but may no longer receive regular updates.
 
 ### Demo
 
 <p align="center">
-  <a href="../../releases/download/v0.3/voidos-v0.3-shortcuts-guide.mp4"><img src="press/thumb-v0.3-shortcuts.jpg" width="30%" alt="Watch: the shortcuts guide"></a>
-  <a href="../../releases/download/v0.2/voidos-demo-mono-23s-reddit.mp4"><img src="press/thumb-demo-mono.jpg" width="30%" alt="Watch: home screen and notifications"></a>
-  <a href="../../releases/download/v0.2/voidos-v0.2-hub-23s-reddit.mp4"><img src="press/thumb-v0.2-hub.jpg" width="30%" alt="Watch: notifications panel"></a>
-  <a href="../../releases/download/v0.2/voidos-v0.2-theme-23s-reddit.mp4"><img src="press/thumb-v0.2-theme.jpg" width="30%" alt="Watch: settings and theming"></a>
+  <a href="../../raw/main/press/video/titan-demo-purple.mp4"><img src="press/video/titan-demo-purple-poster.jpg" width="30%" alt="Watch: tour"></a>
+  <a href="../../raw/main/press/video/titan-app-list.mp4"><img src="press/video/titan-app-list-poster.jpg" width="30%" alt="Watch: app list and search"></a>
+  <a href="../../raw/main/press/video/titan-purple.mp4"><img src="press/video/titan-purple-poster.jpg" width="30%" alt="Watch: home screen"></a>
 </p>
-<p align="center"><sub>Tap a frame to download and play the clip.</sub></p>
-
-<br>
+<p align="center"><sub>Tap a frame to play the clip.</sub></p>
 
 ### What it is
 
-No feeds, no suggestions, no AI, nothing to scroll.
+No feeds, no suggestions, no AI, nothing to scroll. Start typing to open an app, contact or setting. Type `ws` to search the web. Notifications live in one hub.
 
+Built for the Unihertz Titan 2 Elite, Clicks Communicator, Zinwa and Key2. Runs on anything with Android 15+.
 
-Built for the Unihertz Titan 2 Elite running Android 16 (future support for Clicks Communicator).
+Want a phone with it already set up? [Voidberry](https://voidberry.ca/).
 
 ### Privacy
 
-The app has **no internet permission**, so it cannot send anything anywhere. No analytics, no accounts, no ads. Notifications are read to display them and are never stored.
+No internet permission, so it can't send anything anywhere. No analytics, no accounts, no ads.
 
-### Install
+### Open beta (0.x)
 
-Android 15 or newer. 3 MB.
+<details>
+<summary>Sideload and checksums</summary>
 
-1. Open this page in **Chrome on the phone** and download the APK.
-2. Tap it in Chrome's downloads.
-3. Allow the install, then choose **Install anyway** at the Play Protect warning. It appears for every app
-   that does not come from the Play Store.
-4. Open Void OS. It will not take over your home screen until you say so.
+Android 15 or newer. Installs separately from the Play version.
 
-### Going back
+1. Open the [v0.4 release](../../releases/tag/v0.4) in Chrome on the phone and download the APK.
+2. Tap it in downloads, allow the install, then **Install anyway** at the Play Protect warning.
+3. Open Void OS. It won't take over your home screen until you say so.
 
-Settings → **Default home app**. Or uninstall, and your previous home screen returns.
-
-
-<br>
-
-<p align="center">
-  <img src="press/01-home.png" width="30%" alt="Empty black home screen with a row of favorite apps">
-  <img src="press/02-search.png" width="30%" alt="Search results stacked above what you type">
-  <img src="press/05-notifications-panel.png" width="30%" alt="Notifications grouped by app">
-</p>
-
-<p align="center">
-  <img src="press/11-notification-pill-on-device.jpg" width="45%" alt="Titan 2 Elite at an angle showing the home screen with a notifications pill">
-</p>
-
-<br>
-
-### Verifying a download
+To go back: Settings → **Default home app**, or uninstall.
 
 ```
 shasum -a 256 voidos-0.4.apk
@@ -77,6 +61,8 @@ shasum -a 256 voidos-0.4.apk
 `0.2` — `6cef93f647c695738b0bbc4ed508cc1c63a8ceb83c6270f5fcace5a282a1a641`
 `0.1` — `d7925e5a7ef4756b1be1821f3a0db6ba7e94d9779d114b5089011178010e1e0a`
 
+</details>
+
 <br>
 
-<p align="center"><sub>Downloads only. No source code here.</sub></p>
+<p align="center"><sub>Made in Waterloo, Ontario. Downloads only. No source code here.</sub></p>

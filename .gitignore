@@ -1,2 +1,3 @@
 *.apk
 *.mp4
+!press/video/*.mp4
