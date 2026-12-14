@@ -15,7 +15,7 @@
   <img src="press/device/titan-app-list-yellow.jpg" width="30%" alt="The app list">
 </p>
 
-> Void OS 1.3 is in closed testing on Google Play. Public launch December 22.
+> Void OS 1.4 is in closed testing on Google Play. Public launch December 22.
 > The 0.x APKs here are still available and free for download, but may no longer receive regular updates.
 
 ### Demo
@@ -29,7 +29,7 @@
 
 ### What it is
 
-No feeds, no suggestions, no AI, nothing to scroll. Start typing to open an app, contact or setting. Type `ws` to search the web. Notifications live in one hub.
+No feeds, no suggestions, no AI, nothing to scroll. Start typing to open an app, contact or setting. Notifications live in one hub.
 
 Built for the Unihertz Titan 2 Elite, Clicks Communicator, Zinwa and Key2. Runs on anything with Android 15+.
 
