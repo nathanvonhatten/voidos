@@ -15,8 +15,8 @@
   <img src="press/device/titan-app-list-yellow.jpg" width="30%" alt="The app list">
 </p>
 
-> Void OS 1.4 is in closed testing on Google Play. Public launch December 22.
-> The 0.x APKs here are still available and free for download, but may no longer receive regular updates.
+> **Get Void OS 1.6 on [Google Play](https://play.google.com/store/apps/details?id=dev.voidos.launcher).** See [what's new](CHANGELOG.md).
+> The 0.x open beta is still here and free to download, but may no longer receive regular updates.
 
 ### Demo
 
@@ -31,18 +31,24 @@
 
 No feeds, no suggestions, no AI, nothing to scroll. Start typing to open an app, contact or setting. Notifications live in one hub.
 
-Built for the Unihertz Titan 2 Elite, Clicks Communicator, Zinwa and Key2. Runs on anything with Android 15+.
+- **Commands:** `ws` searches the web, `fl` finds a place, `cl` calls someone, `tm` sets a timer. There are more, and you can rename them.
+- **Answers in search:** `= 12*7.5` or `cv 5 mi km`, worked out on the phone.
+- **Notifications:** app icons and a count on the home screen. The space bar opens the panel; hold a notification to mark it as read.
+- **Your look:** accent colors, icon themes and icon packs, your own fonts, up to two widgets, and profiles to switch between setups.
+- **Gestures, if you want them:** double tap to lock, swipe for notifications or Android's own panel.
+
+Built for the Unihertz Titan 2 Elite, Clicks Communicator, Zinwa and Key2. Runs on anything with Android 14+.
 
 Want a phone with it already set up? [Voidberry](https://voidberry.ca/).
 
 ### Privacy
 
-No internet permission, so it can't send anything anywhere. No analytics, no accounts, no ads.
+No internet permission, so it can't send anything anywhere. No analytics, no accounts, no ads. The optional lock gesture uses Android's accessibility access only to lock the screen.
 
 ### Open beta (0.x)
 
 <details>
-<summary>Sideload and checksums</summary>
+<summary>Free download, sideload steps and checksums</summary>
 
 Android 15 or newer. Installs separately from the Play version.
 
